@@ -1,3 +1,15 @@
+# inotifywait
+watchrun() {
+  if [ $# -eq 0 ]; then
+    echo "usage: watchrun <command> [args...]" >&2
+    return 1
+  fi
+  inotifywait -mqr -e close_write,moved_to,create --exclude '\.git/|~$|/4913$|\.swp$' --format '%w%f' . | while read -r _; do
+    clear
+    "$@"
+  done
+}
+
 # Git Sync Status
 function gss() {
   LOCAL=$(git rev-parse @)

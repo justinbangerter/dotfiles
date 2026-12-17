@@ -160,3 +160,5 @@
 [user]
 	email = jnbangerter@gmail.com
 	name = Justin Bangerter
+[init]
+	defaultBranch = main

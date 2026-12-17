@@ -24,7 +24,7 @@ xterm*cursorColor: green
 xterm*internalBorder: 3
 xterm*scrollBar: false
 xterm*scrollKey: true
-xterm*multiClickTime: 250 
+xterm*multiClickTime: 250
 
 xterm*color0: rgb:00/00/00
 xterm*color1: rgb:a8/00/00
@@ -91,4 +91,5 @@ UXTerm*Background: rgb:00/00/00
 Rxvt.font:  -*-freemono-*-r-*-*-17-*-*-*-*-*-iso8859-8
 //XTerm*font: -*-freemono-*-r-*-*-17-*-*-*-*-*-iso8859-8
 
-Xft.dpi: 144
+Xft.dpi: 120
+

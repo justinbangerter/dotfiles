@@ -17,6 +17,9 @@ dunst &     # screen notification daemon
 
 session=${1:-i3}
 
+BRIGHTNESS=$HOME/.local/state/brightness
+[ -f $BRIGHTNESS ] && brightnessctl -q set "$(cat $BRIGHTNESS)"
+
 case $session in
   i3|i3wm ) exec dbus-run-session i3 --shmlog-size=26214400;;
   xmonad ) exec xmonad;;
